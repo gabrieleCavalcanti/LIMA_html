@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tags Semânticas</title>
+</head>
+
+<!--body - Corpo do HTML-->
+
+<body>
+    <!--nav - Link de navegação-->
+    <!--a - link interno ou externos-->
+    <nav><a href="#time">&lt;time&gt;</a> <a href="#br">&lt;br&gt;</a> <a href="#bdo">&lt;bdo&gt;</a></nav>
+    <!--header - Conteiner, cabeçalho para pagina-->
+    <header>
+        <!--h1 - Nivel 1 de Titulação-->
+        <h1>Pesquisa sobre tags</h1>
+    </header>
+    <!--main - Conteudo principal-->
+    <main>
+        <!--section - Definir Seção dentro do Doc-->
+        <section>
+            <!--h1 - Nivel 2 de Titulação-->
+            <h2 id="time">
+                &lt;time&gt; &lt;/time&gt;
+            </h2>
+            <!--article - Expecifica um conteudo independente-->
+            <article>
+                <!--p - Representação de paragrafo-->
+                <p>É usada para marcar datas e horas de forma semântica, facilitando a interpretação tanto para humanos
+                    quanto para máquinas.
+
+                    Atributo datetime: O atributo datetime é usado para fornecer a versão da data/hora em um formato
+                    padrão (ISO 8601), que é legível por máquinas.
+
+                    <!--strong - Indicar inportancia no texto-->
+                    Conteúdo visível: O conteúdo entre as tags <strong> &lt;time&gt; </strong> e <strong> &lt;/time&gt;
+                    </strong> é o texto que será
+                    exibido para o usuário.
+                </p>
+                
+                <!--ul - lista não Ordenadas-->
+                <ul>
+                    <!--li - Lista-->
+                    <li>datetime - especifica a data e hora em formato legível por máquina</li>
+                    <li>pubdate - indica que a data/hora representa a data de publicação do artigo ao qual pertence.  </li>
+                </ul>
+
+                <!--h1 - Nivel 3 de Titulação-->
+                <h3> &lt;time datetime="2024-08-05T14:30:00"&gt; 5 de agosto de 2024, 14:30 &lt;/time&gt; </h3>
+                <!--h1 - Nivel 4 de Titulação-->
+                <h4><time datetime="2024-08-05T14:30:00">5 de agosto de 2024, 14:30</time></h4>
+            </article>
+
+        </section>
+        <section>
+
+            <h2 id="br">
+                &lt;br&gt;
+            </h2>
+            <article>
+                <p>A tag <strong> &lt;br&gt; </strong> em HTML, que significa "break" (quebra), é utilizada para inserir
+                    uma quebra de
+                    linha em um texto </p>
+
+                <h3>To force &lt;br&gt; line breaks&lt;br&gt; in a text,&lt;br&gt; use the br&lt;br&gt; element. </h3>
+                <h4>To force<br> line breaks<br> in a text,<br> use the br<br> element.</h4>
+
+            </article>
+        </section>
+        <section>
+            <h2 id="bdo">
+                &lt;bdo&gt; &lt;/bdo&gt;
+            </h2>
+            <article>
+                <p>A tag HTML <strong>&lt;bdo&gt;</strong> (Bidirectional Override) serve para sobrescrever a direção
+                    padrão do texto.
+                    Ela
+                    permite que o desenvolvedor especifique explicitamente a direção em que o texto dentro dela será
+                    exibido, seja da esquerda para a direita (LTR) ou da direita para a esquerda (RTL). </p>
+
+                <h3>&lt;bdo dir="ltr"&gt;Este texto será exibido da esquerda para a direita.&lt;/bdo&gt; </h3>
+                <h4><bdo dir="ltr">Este texto será exibido da esquerda para a direita.</bdo> </h4>
+
+                <h3>&lt;bdo dir="rtl"&gt;Este texto será exibido da esquerda para a direita.&lt;/bdo&gt; </h3>
+                <h4><bdo dir="rtl">Este texto será exibido da esquerda para a direita.</bdo> </h4>
+
+                <!--ol - lista Ordenadas-->
+                <ol>
+                    <li>LTR (Left-to-Right), que é a direção padrão da esquerda para a direita, como em português e inglês</li>
+                    <li>RTL (Right-to-Left), que é a direção da direita para a esquerda, usada em idiomas como árabe e hebraico. </li>
+                </ol>
+
+            </article>
+        </section>
+    </main>
+    <!--Definir Rodapé-->
+    <footer id="Rodapé">Existem muitas Tags no HTML</footer>
+
+</body>
+
+</html>
